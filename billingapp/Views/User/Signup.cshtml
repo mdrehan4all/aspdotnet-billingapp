@@ -1,0 +1,30 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<div class="container">
+    <div class="row shadow p-4 rounded-2">
+        <div class="col-md-12">
+            @{
+                if (TempData["message"] != null && TempData["alert"] == "success")
+                {
+                    <p class="alert alert-primary">@TempData["message"]</p>
+                }
+                else if (TempData["message"] != null && TempData["alert"] == "failed")
+                {
+                    <p class="alert alert-danger">@TempData["message"]</p>
+                }
+            }
+            <h1>Signup</h1>
+            <form method="POST" action="">
+                <input type="text" name="name" placeholder="Enter your full name" class="form-control mt-2" />
+                <input type="text" name="email" placeholder="Enter your email" class="form-control mt-2" />
+                <input type="password" name="password" placeholder="Enter your password" class="form-control mt-2" />
+                <button type="submit" class="btn btn-primary w-100 mt-2">Signup</button>
+            </form>
+
+            <a href="/User/Login" class="btn btn-outline-primary w-100 mt-5">Login</a>
+        </div>
+    </div>
+</div>

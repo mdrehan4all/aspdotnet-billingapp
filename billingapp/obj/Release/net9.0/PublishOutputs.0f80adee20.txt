@@ -1,0 +1,7 @@
+C:\Users\hp\source\repos\billingapp\billingapp\obj\Release\net9.0\PubTmp\Out\billingapp.exe
+C:\Users\hp\source\repos\billingapp\billingapp\obj\Release\net9.0\PubTmp\Out\appsettings.Development.json
+C:\Users\hp\source\repos\billingapp\billingapp\obj\Release\net9.0\PubTmp\Out\appsettings.json
+C:\Users\hp\source\repos\billingapp\billingapp\obj\Release\net9.0\PubTmp\Out\billingapp.dll
+C:\Users\hp\source\repos\billingapp\billingapp\obj\Release\net9.0\PubTmp\Out\billingapp.deps.json
+C:\Users\hp\source\repos\billingapp\billingapp\obj\Release\net9.0\PubTmp\Out\billingapp.runtimeconfig.json
+C:\Users\hp\source\repos\billingapp\billingapp\obj\Release\net9.0\PubTmp\Out\billingapp.pdb
